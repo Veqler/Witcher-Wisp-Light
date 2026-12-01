@@ -1,0 +1,21 @@
+{
+  "name": "Witcher Wisp Light + Combat Jump",
+  "version": "0.5.1",
+  "source_commits": {
+    "jump": "22f09b4"
+  },
+  "status": "RELEASE",
+  "combined_folder_game_test": "NOT_PERFORMED",
+  "boat_escape_and_combat_ledge_climb": "NOT_VERIFIED",
+  "files": {
+    "modWispLightCombatJump/content/scripts/local/witcherWispLight.ws": "6085df843c2ec61e3dfcc40bacec399bd1960f0a521366209d5fc7caa93951fc",
+    "modWispLightCombatJump/content/scripts/local/combatCapsJump.ws": "4648e8acd450d190ba6ea8717f97436d1a5fad05b6b347dd2f7a29388ae85a4b",
+    "INSTALL.cmd": "05592d203e7231b5870d1c499ffc3dc101b2c7174d4ed610227cc91c45a7aa6d",
+    "install.ps1": "614448b6c163d07725ec847e3441e5f552563e32d449f083639b68dd9315d014",
+    "README_RU.md": "43761ab7691fba96f6b1b136cb56e01b37ae30317d7eb090c58b7d7060ef8dcf",
+    "README_EN.md": "03312b5a592efd2f9bd67ed20ff54bab3a7d790e33be947cc25d320d8b49c73a",
+    "CREDITS.md": "2b07bbe22b1120f039223b8f327a55d83c3e3f59f706314569e678377b09cd7a",
+    "THIRD_PARTY_LICENSES.md": "77c4d06dbc8607ad283ed2d798852a1391faf84d768cda2fa9d2f3417d5a14a7",
+    "DRAGONLANTERN_LICENSE.txt": "eaf72e6aabd6207fe53d22a187014caf1533bd4a9da448b3ca0e8af08ffe7469"
+  }
+}
