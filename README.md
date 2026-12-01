@@ -36,10 +36,22 @@ For manual setup, copy `modWispLightCombatJump` to the game's `Mods` folder
 and set up the keys using [README_EN.md](README_EN.md). Manual installation
 requires only the game and a text editor. See also [README_RU.md](README_RU.md).
 
-## Third-party notices
+## Licensing and attribution
 
-The DragonLantern-derived integration patterns carry the upstream MIT notice.
-See [third-party notices](THIRD_PARTY_LICENSES.md) and
-[the original notice](DRAGONLANTERN_LICENSE.txt). The mod references game assets
-installed with The Witcher 3. Those assets stay with the game. This repository
-does not assign a project-wide license.
+**Original project contributions have no project-wide license grant.**
+This includes the original gameplay code, the installer scripts, and the ZIP
+packager. Permission to reuse those contributions must come from the applicable
+rights holder.
+
+**DragonLantern-derived portions of the lantern integration** retain the MIT
+terms from [DragonLantern by remathes](https://github.com/remathes/DragonLantern).
+The [full upstream copyright and permission notice](third_party/DRAGONLANTERN_LICENSE.txt)
+applies to those portions and must accompany redistributed copies or substantial
+portions of the covered code.
+
+**The Witcher 3 resources** are referenced at runtime and supplied by the game.
+Their rights remain with CD PROJEKT RED and the respective rights holders.
+
+See [credits](CREDITS.md) and the [original distribution notices](third_party/THIRD_PARTY_LICENSES.md).
+The packager places both notices at the ZIP root to reproduce the 0.5.1 archive
+submitted for review.

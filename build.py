@@ -18,7 +18,10 @@ def build():
 
     files = {"MANIFEST.json": manifest_bytes}
     for name, expected_hash in manifest["files"].items():
-        contents = (ROOT / name).read_bytes()
+        source = ROOT / name
+        if name in {"DRAGONLANTERN_LICENSE.txt", "THIRD_PARTY_LICENSES.md"}:
+            source = ROOT / "third_party" / name
+        contents = source.read_bytes()
         if hashlib.sha256(contents).hexdigest() != expected_hash:
             raise ValueError(f"Release source differs from the manifest: {name}")
         files[name] = contents
