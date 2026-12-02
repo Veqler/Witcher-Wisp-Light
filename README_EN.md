@@ -1,6 +1,6 @@
-# Witcher Wisp Light + Combat Jump 0.5.1
+# Witcher Wisp Light + Combat Jump 0.5.2
 
-Close the game, extract the entire ZIP and double-click INSTALL.cmd. It installs both scripts and sets up Minus and Combat Caps Lock, replacing any bindings on those keys in the relevant sections. Your previous input.settings is backed up alongside the file. Run INSTALL.cmd again to repair reset controls. If detection fails, enter the game folder containing bin. For manual installation follow the steps below.
+Manual installation. The author confirmed the mod works on game patch 5.02. TW3SE is optional for your other mods and is not required here.
 
 A hands-free magical companion lights the way on foot, on horseback and by boat. Caps Lock lets Geralt jump from the ground between actions in combat.
 
@@ -18,7 +18,7 @@ In [Combat] replace the existing Caps Lock binding (normally IK_CapsLock=(Action
 Minus toggles the wisp; it starts off after save loading. Caps Lock requests a normal jump during combat while grounded and between active actions. Space remains combat roll. Caps no longer toggles sprint in combat; outside combat its existing behavior is unchanged. Attack/roll animations, quest restrictions and normal jump/movement eligibility remain enforced. This is not unrestricted mid-animation jumping.
 
 ## Requirements and compatibility
-User-tested on The Witcher 3 Remastered 5.01 DX12, built-in REDkit script annotations. No TW3SE, Python, TTS Reader, AutoRUN or external lighting package. Other revisions, DX11 and Classic 1.32 not claimed supported. 
+User-tested on The Witcher 3 Remastered 5.01 DX12, built-in REDkit script annotations. No TW3SE, Python, TTS Reader, AutoRUN or external lighting package. Other revisions, DX11 and Classic 1.32 not claimed supported. Manual key configuration required.
 User confirmed cave lighting, visible wisp following while orbiting the camera on a boat, combat light toggle and combat ground jumping. Swimming and diving were user-tested. The user also confirmed the wisp fix during rolls. Broad mod compatibility is not guaranteed.
 Jumping out of a boat under siren attack and climbing/pulling up onto ledges during combat are NOT verified features. Those are separate game actions; ground jumping does not establish support for them.
 Main light brightness 88 / radius 18, warm, without shadows; it may shine through walls. Stock wisp adds its own light and soft/trailing particles, with no new texture/model. Sound emitter suppression is implemented, not separately certified silent in every scene. Full save/death/world/cutscene/water/riding/photo-mode regression remains incomplete. Nonpersistent entities and cleanup/hide hooks exist but do not establish zero leaks/duplicates in every case. Other mods wrapping the same combat transition/player/world hooks may conflict.

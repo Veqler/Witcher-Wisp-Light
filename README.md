@@ -1,40 +1,30 @@
 # Witcher Wisp Light + Combat Jump
 
-This repository contains the source for Nexus Mods release **0.5.1**, tagged
-`v0.5.1`. The two WitcherScript files and both installer scripts are the
-original files from that release archive.
+Witcher Wisp Light + Combat Jump adds a hands-free magical light and a grounded
+jump during combat. Release **0.5.2** targets The Witcher 3 Remastered on PC.
+The author confirmed that the gameplay scripts work on patch 5.02.
+
+## Install
+
+Close the game. Extract the release ZIP, copy `modWispLightCombatJump` into
+the game's `Mods` folder, and set up Minus and Combat Caps Lock in
+`input.settings` using [the English guide](README_EN.md) or
+[the Russian guide](README_RU.md). Installation is manual. The game loads the
+two WitcherScript files directly. The mod requires no external dependencies.
 
 ## Build the release ZIP
 
-No compilation is required to package this mod. The two `.ws` files are shipped
-as source and processed by The Witcher 3 when it loads mods. The installer is
-shipped as readable Windows batch and PowerShell scripts.
+1. Check out `git checkout v0.5.2`.
+2. Run `python build.py` from the repository root.
+3. Find the ZIP in `dist/WitcherWispLight-CombatJump-0.5.2.zip`.
 
-1. Check out `git checkout v0.5.1`.
-2. From the repository root, run `python build.py`. The script only uses the
-   Python standard library. The byte-for-byte reference build uses CPython
-   **3.12.2** with zlib **1.3.1**.
-3. Find the result at
-   `dist/WitcherWispLight-CombatJump-0.5.1.zip`. Its reference SHA-256 is
-   `3dc69b8a48139d1aeca625f57b9bc1cf3b37355a9999da4034f2f49f1ee76f18`.
+Packaging requires Python's standard library. No compilation or external
+packages are required. The reference build uses CPython 3.12.2 and zlib 1.3.1.
+The packager validates the files against the release manifest. Other zlib
+versions may produce different compressed bytes. Move the old output before
+rebuilding because the packager refuses to overwrite an existing ZIP.
 
-The packager validates every payload file against the original release manifest.
-It reads only the checked-out release files and writes the ZIP under `dist/`.
-Move the previous output before rerunning, as the packager refuses to overwrite
-it. Other zlib versions may produce different compressed bytes.
-
-## Installer and manual setup
-
-The game uses the scripts in `modWispLightCombatJump/`. Version 0.5.1 adds an
-optional `INSTALL.cmd` launcher for `install.ps1`. It invokes the Windows
-PowerShell supplied by Windows with `-ExecutionPolicy Bypass` for that process.
-The installer locates the game or asks for its folder, copies the two scripts,
-and backs up `input.settings` before updating the key bindings. It performs
-local file and registry operations.
-
-For manual setup, copy `modWispLightCombatJump` to the game's `Mods` folder
-and set up the keys using [README_EN.md](README_EN.md). Manual installation
-requires only the game and a text editor. See also [README_RU.md](README_RU.md).
+See the [changelog](CHANGELOG.txt) for release changes.
 
 ## Licensing and attribution
 
@@ -53,5 +43,4 @@ portions of the covered code.
 Their rights remain with CD PROJEKT RED and the respective rights holders.
 
 See [credits](CREDITS.md) and the [original distribution notices](third_party/THIRD_PARTY_LICENSES.md).
-The packager places both notices at the ZIP root to reproduce the 0.5.1 archive
-submitted for review.
+The packager places both notices at the ZIP root when building the release ZIP.

@@ -1,4 +1,4 @@
-"""Rebuild the original v0.5.1 distribution from its shipped sources."""
+"""Rebuild the v0.5.2 distribution from its shipped sources."""
 
 import hashlib
 import json
@@ -6,8 +6,8 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent
-VERSION = "0.5.1"
-RELEASE_DATE = (2026, 11, 10, 0, 0, 0)
+VERSION = "0.5.2"
+RELEASE_DATE = (2026, 12, 2, 0, 0, 0)
 
 
 def build():
